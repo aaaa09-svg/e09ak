@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>e09ak | Official Website</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="e09ak official website. Public figure, dominance mindset, fitness and personal brand.">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;scroll-behavior:smooth;}
+body{background:linear-gradient(120deg,#000,#0f2027,#000);color:white;}
+
+header{
+display:flex;justify-content:space-between;padding:20px 10%;
+background:rgba(0,0,0,0.4);backdrop-filter:blur(10px);
+border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+.logo{font-size:24px;font-weight:600;color:#00ffd5;}
+
+nav a{margin-left:25px;text-decoration:none;color:white;transition:0.3s;}
+nav a:hover{color:#00ffd5;}
+
+.hero{height:100vh;display:flex;justify-content:center;align-items:center;text-align:center;padding:0 10%;}
+
+.glass{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(15px);
+border:1px solid rgba(255,255,255,0.1);
+padding:40px;border-radius:20px;
+}
+
+.hero img{
+width:150px;height:150px;border-radius:50%;
+object-fit:cover;border:3px solid #00ffd5;margin-bottom:20px;
+}
+
+.hero h1{font-size:42px;letter-spacing:3px;}
+
+.typing{color:#00ffd5;font-weight:600;margin-top:10px;height:24px;}
+
+.btn{
+display:inline-block;margin-top:20px;padding:10px 25px;
+border:1px solid #00ffd5;color:#00ffd5;text-decoration:none;
+border-radius:30px;transition:0.3s;
+}
+.btn:hover{background:#00ffd5;color:black;}
+
+section{padding:80px 10%;}
+.section-title{font-size:30px;margin-bottom:30px;color:#00ffd5;}
+
+.counter{font-size:20px;margin-top:10px;color:#aaa;}
+
+.instagram{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:15px;
+}
+.instagram img{width:100%;border-radius:15px;transition:0.3s;}
+.instagram img:hover{transform:scale(1.05);}
+
+.download{
+padding:20px;border:1px solid rgba(255,255,255,0.1);
+border-radius:15px;display:inline-block;
+}
+
+footer{text-align:center;padding:30px;border-top:1px solid rgba(255,255,255,0.1);color:#777;}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">e09ak</div>
+<nav>
+<a href="#about">About</a>
+<a href="#instagram">Instagram</a>
+<a href="#download">Free</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="glass">
+<img src="your-photo.jpg" alt="e09ak">
+<h1>PUBLIC FIGURE</h1>
+<div class="typing" id="typing"></div>
+
+<a href="https://instagram.com/e09ak" class="btn" target="_blank">Instagram</a>
+<div class="counter">Visitors: <span id="count">0</span></div>
+</div>
+</section>
+
+<section id="about">
+<h2 class="section-title">About Me</h2>
+<p>I am e09ak — focused on dominance, discipline, fitness, and building a powerful digital identity.
+No excuses. No limits. Only growth.</p>
+</section>
+
+<section id="instagram">
+<h2 class="section-title">Instagram</h2>
+<div class="instagram">
+<img src="https://picsum.photos/300?1">
+<img src="https://picsum.photos/300?2">
+<img src="https://picsum.photos/300?3">
+<img src="https://picsum.photos/300?4">
+<img src="https://picsum.photos/300?5">
+<img src="https://picsum.photos/300?6">
+</div>
+</section>
+
+<section id="download">
+<h2 class="section-title">Free Fitness Routine</h2>
+<div class="download">
+<p>Download my beginner workout plan 🔥</p>
+<a href="#" class="btn">Download PDF</a>
+</div>
+</section>
+
+<section id="contact">
+<h2 class="section-title">Contact</h2>
+<p>📍 Dumka / India</p>
+<p>📸 Instagram: @e09ak</p>
+<p>📧 yourmail@email.com</p>
+</section>
+
+<footer>
+© 2026 e09ak. All rights reserved.
+</footer>
+
+<script>
+const text="Born to Dominate";
+let i=0;
+function type(){
+if(i<text.length){
+document.getElementById("typing").innerHTML+=text.charAt(i);
+i++;setTimeout(type,80);
+}}
+type();
+
+// Visitor counter
+let count=localStorage.getItem("visitCount");
+count=count?parseInt(count)+1:1;
+localStorage.setItem("visitCount",count);
+document.getElementById("count").innerText=count;
+</script>
+
+</body>
+</html>
